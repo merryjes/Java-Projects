@@ -1,2 +1,5 @@
 Arrays/oracleJdk-27/
 *.class
+
+# Local student records
+Student/students.txt
